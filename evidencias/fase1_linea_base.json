@@ -1,0 +1,24 @@
+{
+  "parametros": 34627,
+  "vocabulario": 804,
+  "n_test": 301,
+  "tflite_misma_clase": 301,
+  "mediciones": [
+    {
+      "variante": "Base (.keras)",
+      "accuracy": 0.6744186046511628,
+      "kb": 461.30078125,
+      "kb_gzip": 387.876953125,
+      "media_ms": 4.259341899305582,
+      "p95_ms": 5.839489988284185
+    },
+    {
+      "variante": "TFLite float32",
+      "accuracy": 0.6744186046511628,
+      "kb": 147.578125,
+      "kb_gzip": 129.5263671875,
+      "media_ms": 0.22799399989889935,
+      "p95_ms": 0.362234964268282
+    }
+  ]
+}
