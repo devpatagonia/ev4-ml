@@ -1,0 +1,112 @@
+[
+  {
+    "comentario": "Compré la freidora para el cumpleaños de mi papá y quedó fascinado; las papas salen crujientes en diez minutos.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.69,
+      "malo": 0.3045,
+      "neutro": 0.0054
+    }
+  },
+  {
+    "comentario": "El repartidor dejó la caja bajo la lluvia, la impresora venía mojada y ahora no imprime ni una hoja.",
+    "esperada": "malo",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.6131,
+      "malo": 0.3566,
+      "neutro": 0.0302
+    }
+  },
+  {
+    "comentario": "Recibí el pedido el jueves en la tarde. Es de color gris y trae dos cables de repuesto.",
+    "esperada": "neutro",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0206,
+      "malo": 0.979,
+      "neutro": 0.0004
+    }
+  },
+  {
+    "comentario": "No pensé que una lámpara tan barata iluminara tan bien toda la pieza.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.6464,
+      "malo": 0.3508,
+      "neutro": 0.0028
+    }
+  },
+  {
+    "comentario": "Uf, qué gran idea vender audífonos que solo se escuchan por un lado.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.2661,
+      "malo": 0.5107,
+      "neutro": 0.2232
+    }
+  },
+  {
+    "comentario": "Es bonito, aunque todavía no sé si vale lo que pagué por él.",
+    "esperada": "neutro",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0283,
+      "malo": 0.0974,
+      "neutro": 0.8743
+    }
+  },
+  {
+    "comentario": "No es que sea malo, es que es francamente pésimo.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.2758,
+      "malo": 0.6211,
+      "neutro": 0.1031
+    }
+  },
+  {
+    "comentario": "Mi abuelo, que no se lleva bien con la tecnología, aprendió a usar la tablet en una tarde.",
+    "esperada": "bueno",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0678,
+      "malo": 0.3417,
+      "neutro": 0.5905
+    }
+  },
+  {
+    "comentario": "Ya llegó el polerón; me queda justito y el color es igual al de la foto.",
+    "esperada": "neutro",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0144,
+      "malo": 0.9603,
+      "neutro": 0.0254
+    }
+  },
+  {
+    "comentario": "Al comienzo me encantó, pero al mes se le soltó la suela a las zapatillas.",
+    "esperada": "malo",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.4758,
+      "malo": 0.4758,
+      "neutro": 0.0483
+    }
+  }
+]
