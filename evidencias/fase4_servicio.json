@@ -1,112 +1,365 @@
 [
   {
-    "comentario": "Compré la freidora para el cumpleaños de mi papá y quedó fascinado; las papas salen crujientes en diez minutos.",
+    "comentario": "El soporte para libros mantiene las páginas abiertas y me permite estudiar sin sujetarlas, excelente compra.",
     "esperada": "bueno",
     "ev3": "bueno",
     "clase": "bueno",
     "probabilidades": {
-      "bueno": 0.69,
-      "malo": 0.3045,
-      "neutro": 0.0054
+      "bueno": 0.9929,
+      "malo": 0.007,
+      "neutro": 0.0001
     }
   },
   {
-    "comentario": "El repartidor dejó la caja bajo la lluvia, la impresora venía mojada y ahora no imprime ni una hoja.",
+    "comentario": "Compré este arnés para mi perro y los paseos son mucho más cómodos, queda firme y se ajusta fácilmente.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9913,
+      "malo": 0.0048,
+      "neutro": 0.0039
+    }
+  },
+  {
+    "comentario": "La cortina bloquea la luz de la calle y por fin puedo dormir con la pieza oscura, estoy muy conforme.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9971,
+      "malo": 0.0024,
+      "neutro": 0.0005
+    }
+  },
+  {
+    "comentario": "Las etiquetas se pegaron bien en todos los frascos y siguen legibles después de lavarlos, las recomiendo.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.8774,
+      "malo": 0.1224,
+      "neutro": 0.0003
+    }
+  },
+  {
+    "comentario": "No me arrepiento de haber elegido este paraguas, lo usé con viento y lluvia y me mantuvo seco.",
+    "esperada": "bueno",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0108,
+      "malo": 0.9892,
+      "neutro": 0.0001
+    }
+  },
+  {
+    "comentario": "Con esta base el computador no se mueve cuando escribo y tampoco se calienta como antes, quedé satisfecho.",
+    "esperada": "bueno",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0071,
+      "malo": 0.0956,
+      "neutro": 0.8972
+    }
+  },
+  {
+    "comentario": "No tuve que comprar adaptadores ni llamar a nadie para instalar el timbre, quedó funcionando a la primera.",
+    "esperada": "bueno",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0154,
+      "malo": 0.2633,
+      "neutro": 0.7213
+    }
+  },
+  {
+    "comentario": "El paquete llegó un día después de lo anunciado, pero el saco de dormir abriga muchísimo y volvería a comprarlo.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.7591,
+      "malo": 0.021,
+      "neutro": 0.2199
+    }
+  },
+  {
+    "comentario": "La caja venía abollada, aunque todas las piezas del rompecabezas estaban intactas y la impresión es preciosa.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9752,
+      "malo": 0.0024,
+      "neutro": 0.0224
+    }
+  },
+  {
+    "comentario": "Ta bacán la lonchera, la llevo a la pega y no se me ha dado vuelta nada adentro de la mochila.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.8938,
+      "malo": 0.1029,
+      "neutro": 0.0033
+    }
+  },
+  {
+    "comentario": "Me salvaron con el regalo pa mi sobrino, llegó antes de su cumple y el cabro quedó chocho con el tren.",
+    "esperada": "bueno",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9546,
+      "malo": 0.0008,
+      "neutro": 0.0446
+    }
+  },
+  {
+    "comentario": "La costura del cojín está abierta y el relleno se sale por un costado, quiero que me devuelvan la plata.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.001,
+      "malo": 0.9984,
+      "neutro": 0.0007
+    }
+  },
+  {
+    "comentario": "El pegamento no fija ni una hoja de papel, fue una compra inútil y no lo recomiendo.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0005,
+      "malo": 0.9995,
+      "neutro": 0.0
+    }
+  },
+  {
+    "comentario": "Me cobraron el juego completo de herramientas y enviaron solo el estuche vacío, exijo una solución.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0003,
+      "malo": 0.9997,
+      "neutro": 0.0
+    }
+  },
+  {
+    "comentario": "Al tercer uso la rueda de la maleta quedó en mi mano y tuve que llevarla cargada hasta el terminal.",
     "esperada": "malo",
     "ev3": "bueno",
     "clase": "bueno",
     "probabilidades": {
-      "bueno": 0.6131,
-      "malo": 0.3566,
-      "neutro": 0.0302
+      "bueno": 0.9929,
+      "malo": 0.0057,
+      "neutro": 0.0013
     }
   },
   {
-    "comentario": "Recibí el pedido el jueves en la tarde. Es de color gris y trae dos cables de repuesto.",
-    "esperada": "neutro",
+    "comentario": "Llené la botella y al sacarla de la mochila el agua estaba entre mis cuadernos, la tapa seguía puesta.",
+    "esperada": "malo",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9701,
+      "malo": 0.029,
+      "neutro": 0.0009
+    }
+  },
+  {
+    "comentario": "Después de diez minutos sentado, una pata del taburete se dobló y terminé en el suelo.",
+    "esperada": "malo",
     "ev3": "malo",
     "clase": "malo",
     "probabilidades": {
-      "bueno": 0.0206,
-      "malo": 0.979,
+      "bueno": 0.0026,
+      "malo": 0.997,
       "neutro": 0.0004
     }
   },
   {
-    "comentario": "No pensé que una lámpara tan barata iluminara tan bien toda la pieza.",
-    "esperada": "bueno",
-    "ev3": "bueno",
-    "clase": "bueno",
-    "probabilidades": {
-      "bueno": 0.6464,
-      "malo": 0.3508,
-      "neutro": 0.0028
-    }
-  },
-  {
-    "comentario": "Uf, qué gran idea vender audífonos que solo se escuchan por un lado.",
+    "comentario": "El reloj se ve elegante, pero pierde varios minutos cada día y no me sirve para llegar a la hora.",
     "esperada": "malo",
     "ev3": "malo",
     "clase": "malo",
     "probabilidades": {
-      "bueno": 0.2661,
-      "malo": 0.5107,
-      "neutro": 0.2232
+      "bueno": 0.0513,
+      "malo": 0.5373,
+      "neutro": 0.4115
     }
   },
   {
-    "comentario": "Es bonito, aunque todavía no sé si vale lo que pagué por él.",
+    "comentario": "La atención por chat fue amable, pero enviaron otra medida por segunda vez y ya pedí el reembolso.",
+    "esperada": "malo",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0188,
+      "malo": 0.0516,
+      "neutro": 0.9295
+    }
+  },
+  {
+    "comentario": "Qué práctico el dispensador de jabón, necesito abrirlo y sacar el líquido con la mano porque la bomba no baja.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0447,
+      "malo": 0.9542,
+      "neutro": 0.0012
+    }
+  },
+  {
+    "comentario": "Maravilloso el calendario, así podré organizar el año pasado porque me enviaron una edición vencida.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.0083,
+      "malo": 0.9885,
+      "neutro": 0.0032
+    }
+  },
+  {
+    "comentario": "La engrapadora salió re penca, se traba a cada rato y me deja todos los papeles mascados.",
+    "esperada": "malo",
+    "ev3": "malo",
+    "clase": "malo",
+    "probabilidades": {
+      "bueno": 0.001,
+      "malo": 0.999,
+      "neutro": 0.0
+    }
+  },
+  {
+    "comentario": "El organizador sirve para guardar las cosas, aunque no encuentro una diferencia importante respecto de una caja común.",
     "esperada": "neutro",
     "ev3": "neutro",
     "clase": "neutro",
     "probabilidades": {
-      "bueno": 0.0283,
-      "malo": 0.0974,
-      "neutro": 0.8743
+      "bueno": 0.0054,
+      "malo": 0.0058,
+      "neutro": 0.9888
     }
   },
   {
-    "comentario": "No es que sea malo, es que es francamente pésimo.",
-    "esperada": "malo",
-    "ev3": "malo",
-    "clase": "malo",
-    "probabilidades": {
-      "bueno": 0.2758,
-      "malo": 0.6211,
-      "neutro": 0.1031
-    }
-  },
-  {
-    "comentario": "Mi abuelo, que no se lleva bien con la tecnología, aprendió a usar la tablet en una tarde.",
-    "esperada": "bueno",
+    "comentario": "El mantel es corriente, cumple su función y no tengo una opinión especialmente buena ni mala.",
+    "esperada": "neutro",
     "ev3": "neutro",
     "clase": "neutro",
     "probabilidades": {
-      "bueno": 0.0678,
-      "malo": 0.3417,
-      "neutro": 0.5905
+      "bueno": 0.0273,
+      "malo": 0.1182,
+      "neutro": 0.8545
     }
   },
   {
-    "comentario": "Ya llegó el polerón; me queda justito y el color es igual al de la foto.",
+    "comentario": "El cuaderno está dentro de lo habitual para este precio, nada que destacar ni reclamar.",
     "esperada": "neutro",
-    "ev3": "malo",
-    "clase": "malo",
+    "ev3": "neutro",
+    "clase": "neutro",
     "probabilidades": {
-      "bueno": 0.0144,
-      "malo": 0.9603,
-      "neutro": 0.0254
+      "bueno": 0.0011,
+      "malo": 0.0016,
+      "neutro": 0.9973
     }
   },
   {
-    "comentario": "Al comienzo me encantó, pero al mes se le soltó la suela a las zapatillas.",
-    "esperada": "malo",
+    "comentario": "La bandeja me parece aceptable, no destaca por el material ni por el diseño pero se puede usar.",
+    "esperada": "neutro",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0,
+      "malo": 0.0,
+      "neutro": 1.0
+    }
+  },
+  {
+    "comentario": "Retiré el pedido en la sucursal del centro, el paquete contiene seis sobres y una boleta.",
+    "esperada": "neutro",
     "ev3": "bueno",
     "clase": "bueno",
     "probabilidades": {
-      "bueno": 0.4758,
-      "malo": 0.4758,
-      "neutro": 0.0483
+      "bueno": 0.4496,
+      "malo": 0.3794,
+      "neutro": 0.171
+    }
+  },
+  {
+    "comentario": "El florero mide veinte centímetros y tiene la base circular, lo dejé sobre la mesa del comedor.",
+    "esperada": "neutro",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9996,
+      "malo": 0.0002,
+      "neutro": 0.0002
+    }
+  },
+  {
+    "comentario": "La bolsa trae un ovillo verde y dos blancos, cada uno indica cien gramos en la etiqueta.",
+    "esperada": "neutro",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9396,
+      "malo": 0.0603,
+      "neutro": 0.0001
+    }
+  },
+  {
+    "comentario": "¿Venden por separado las fundas para este modelo de almohada?",
+    "esperada": "neutro",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.2602,
+      "malo": 0.2896,
+      "neutro": 0.4502
+    }
+  },
+  {
+    "comentario": "¿Cuánto mide el cable de la lámpara y qué tipo de ampolleta necesita?",
+    "esperada": "neutro",
+    "ev3": "bueno",
+    "clase": "bueno",
+    "probabilidades": {
+      "bueno": 0.9424,
+      "malo": 0.0464,
+      "neutro": 0.0112
+    }
+  },
+  {
+    "comentario": "El estuche está piola, sirve pa llevar los lápices pero tampoco tiene ninguna gracia especial.",
+    "esperada": "neutro",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0001,
+      "malo": 0.0,
+      "neutro": 0.9999
+    }
+  },
+  {
+    "comentario": "Lo probé un rato y anda ahí no más, ni pa recomendarlo mucho ni pa decir que salió malo.",
+    "esperada": "neutro",
+    "ev3": "neutro",
+    "clase": "neutro",
+    "probabilidades": {
+      "bueno": 0.0,
+      "malo": 0.0,
+      "neutro": 1.0
     }
   }
 ]

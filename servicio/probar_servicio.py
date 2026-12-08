@@ -1,4 +1,5 @@
-"""Prueba el servicio en ejecucion con los comentarios propios de la Ev. 3."""
+"""Prueba el servicio en ejecucion con los 33 comentarios propios del examen de
+la Ev. 3 y compara cada respuesta con la que dio entonces el modelo original."""
 import csv
 import json
 import sys
@@ -10,7 +11,7 @@ URL = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8000"
 RAIZ = Path(__file__).resolve().parents[1]
 sys.stdout.reconfigure(errors="replace")
 
-with open(RAIZ / "datos" / "pruebas_comentarios.csv", encoding="utf-8-sig", newline="") as f:
+with open(RAIZ / "datos" / "examen_propio_predicciones.csv", encoding="utf-8-sig", newline="") as f:
     comentarios = list(csv.DictReader(f))
 
 resultados = []
